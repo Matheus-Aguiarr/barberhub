@@ -68,7 +68,7 @@ Uma API REST feita para gerenciar agendamentos de uma barbearia ficticia.
 ## 🧑‍💻 Autor
 
 **Matheus Aguiar** – Desenvolvedor Java em formação  
-🇧🇷 Guarulhos, São Paulo | Desde Dez/2024
+🇧🇷 Guarulhos, São Paulo 
 
 ---
 
